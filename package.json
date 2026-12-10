@@ -32,7 +32,7 @@
     "geoip-country": "^5.0.202611140331",
     "lil-gui": "^0.21.0",
     "three": "^0.186.1",
-    "ws": "^8.22.0"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "@types/node": "^26.6.5",
